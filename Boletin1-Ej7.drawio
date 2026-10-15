@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="s88XVv-9oME8fZG69TyS">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LiPGhooGKV32FB_JMj74-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="SOCIOS" vertex="1">
+          <mxGeometry height="40" width="100" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-2" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="EMBARCACIONES" vertex="1">
+          <mxGeometry height="40" width="116" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-3" parent="1" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;align=center;" value="AMARRES" vertex="1">
+          <mxGeometry height="40" width="100" x="408" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-5" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-6" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-4" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="POSEEN" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-8" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-7" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-9" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-7" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-7" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="OCUPA" vertex="1">
+          <mxGeometry height="60" width="120" x="398" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-11" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-12" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-10" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="ES PROPIETARIO" vertex="1">
+          <mxGeometry height="60" width="130" x="65" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-21" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-13" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="ZONA" vertex="1">
+          <mxGeometry height="40" width="100" x="752" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-14" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="EMPLEADO" vertex="1">
+          <mxGeometry height="40" width="100" x="752" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-17" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-16" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-18" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-16" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-16" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="PERTENECE" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-20" edge="1" parent="1" source="LiPGhooGKV32FB_JMj74-19" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="LiPGhooGKV32FB_JMj74-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LiPGhooGKV32FB_JMj74-19" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="ENCARGA" vertex="1">
+          <mxGeometry height="60" width="120" x="742" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

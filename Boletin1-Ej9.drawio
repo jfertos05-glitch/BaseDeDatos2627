@@ -1,0 +1,43 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="03zkWD3RGPUO8-cAkQTT">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="ALUMNO" vertex="1">
+          <mxGeometry height="40" width="100" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-6" edge="1" parent="1" source="GEoGFdt-V_5Rkn77IlVE-2" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="GEoGFdt-V_5Rkn77IlVE-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-2" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="ASIGNATURA" vertex="1">
+          <mxGeometry height="40" width="100" x="580" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-12" edge="1" parent="1" source="GEoGFdt-V_5Rkn77IlVE-3" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="GEoGFdt-V_5Rkn77IlVE-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-3" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="PROFESOR" vertex="1">
+          <mxGeometry height="40" width="100" x="580" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-17" edge="1" parent="1" source="GEoGFdt-V_5Rkn77IlVE-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="GEoGFdt-V_5Rkn77IlVE-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-4" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="CURSO" vertex="1">
+          <mxGeometry height="40" width="100" x="350" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-7" edge="1" parent="1" source="GEoGFdt-V_5Rkn77IlVE-5" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="GEoGFdt-V_5Rkn77IlVE-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-5" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="MATRICULADO" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-13" edge="1" parent="1" source="GEoGFdt-V_5Rkn77IlVE-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="GEoGFdt-V_5Rkn77IlVE-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GEoGFdt-V_5Rkn77IlVE-10" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="IMPARTE" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
